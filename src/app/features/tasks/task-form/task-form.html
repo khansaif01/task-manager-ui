@@ -1,0 +1,21 @@
+<p>task-form works!</p>
+<form (ngSubmit)="addTask()">
+
+  <input
+    type="text"
+    [(ngModel)]="title"
+    name="title"
+    placeholder="Task Title"
+  />
+
+  <textarea
+    [(ngModel)]="description"
+    name="description"
+    placeholder="Task Description">
+  </textarea>
+
+  <button type="submit">
+    Add Task
+  </button>
+
+</form>
